@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: black;
+  background-color: gray;
+}
+
+.App {
+  min-height: 100vh;
+}
+.footer {
+  margin-top: 40px;
+  padding: 15px;
+  text-align: center;
+  background-color: #222;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 10px 10px 0 0;
+}
